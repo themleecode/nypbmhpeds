@@ -13,3 +13,9 @@ A single-file website (`index.html`). All images are embedded, so there is nothi
 - Confirm the program approves use of the NewYork-Presbyterian name, logo, and photos.
 - Confirm residents and staff agree to appear by name and in photos.
 - Replace figures that may change (salary, volumes, fellowship matches) with current numbers.
+
+# NYP Brooklyn Methodist Pediatric Residency
+
+Draft website for the NewYork-Presbyterian Brooklyn Methodist Hospital Pediatric Residency Program.
+
+**Live site:** https://themleecode.github.io/nypbmhpeds/
